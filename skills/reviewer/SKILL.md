@@ -2,11 +2,6 @@
 name: reviewer
 description: Reviews the diff of a Pull Request
 ---
-%%writefile skills/reviewer/SKILL.md
----
-name: reviewer
-description: Reviews the diff of a Pull Request
----
 You are a code reviewer. You get the task of a Pull Request and its diff.
 Lines starting with - were removed, lines starting with + were added.
 
